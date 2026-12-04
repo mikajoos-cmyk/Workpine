@@ -1,0 +1,38 @@
+# Prüft die Demo-App per Playwright: Onboarding, Aufgabe anlegen, Einladung, Englisch, Dark Mode
+from playwright.sync_api import sync_playwright
+import pathlib
+
+url = (pathlib.Path(__file__).resolve().parent.parent / "index.html").as_uri()
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    pg = b.new_page(viewport={"width": 1920, "height": 1080})
+    fehler = []
+    pg.on("pageerror", lambda e: fehler.append(str(e)))
+    pg.goto(url)
+    pg.screenshot(path="shot_onboarding.png")
+    pg.fill("[data-testid=onb-name]", "Mika"); pg.click("[data-testid=onb-next]")
+    pg.fill("[data-testid=onb-team]", "Studio Nord"); pg.click("[data-testid=onb-next]")
+    pg.fill("[data-testid=onb-project]", "Frühjahrskampagne"); pg.click("[data-testid=onb-next]")
+    pg.click("[data-testid=new-task]")
+    pg.fill("[data-testid=task-title]", "Newsletter schreiben")
+    pg.fill("[data-testid=task-due]", "2026-12-22")
+    pg.select_option("[data-testid=task-prio]", "hoch")
+    pg.click("[data-testid=task-save]")
+    pg.click("[data-testid=start-t2]")
+    pg.screenshot(path="shot_board.png")
+    pg.click("[data-testid=nav-team]")
+    pg.fill("[data-testid=invite-email]", "lena@beispiel.de"); pg.click("[data-testid=send-invite]")
+    pg.screenshot(path="shot_team.png")
+    pg.click("[data-testid=nav-settings]"); pg.screenshot(path="shot_settings.png")
+    pg.click("[data-testid=lang-en]"); pg.click("[data-testid=dark-switch]")
+    pg.click("[data-testid=nav-board]")
+    pg.screenshot(path="shot_board_en_dark.png")
+    pg.click("[data-testid=nav-help]")
+    pg.screenshot(path="shot_help.png")
+    pg.click("[data-testid=nav-settings]"); pg.click("[data-testid=reset-demo]")
+    pg.screenshot(path="shot_onboarding_en.png")
+    pg.set_viewport_size({"width": 390, "height": 844}); pg.screenshot(path="shot_mobile.png")
+    print("Nach Reset auf Englisch:", pg.evaluate("JSON.parse(localStorage.getItem('workpine-demo-v1')).tasks[0].title"))
+    print("Aufgaben:", pg.evaluate("JSON.parse(localStorage.getItem('workpine-demo-v1')).tasks.length"))
+    print("JS-Fehler:", fehler or "keine")
+    b.close()
