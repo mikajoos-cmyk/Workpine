@@ -61,7 +61,7 @@
   .dd-btn .chev { width: 16px; height: 16px; color: var(--ink-3); transition: transform .15s; }
   .dd-btn[aria-expanded="true"] .chev { transform: rotate(180deg); }
   .dd-btn.compact { min-height: 40px; width: auto; font-size: 14px; font-weight: 600; }
-  .dd-menu { position: absolute; top: calc(100% + 6px); left: 0; min-width: 100%; z-index: 40; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--pop); padding: 6px; max-height: 300px; overflow-y: auto; animation: pop .12s ease-out; }
+  .dd-menu { position: fixed; top: 0; left: 0; z-index: 70; visibility: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--pop); padding: 6px; max-height: 300px; overflow-y: auto; animation: pop .12s ease-out; }
   .dd-menu.right { left: auto; right: 0; }
   @keyframes pop { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
   .dd-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 40px; padding: 6px 10px; border: none; border-radius: 7px; background: transparent; cursor: pointer; text-align: left; white-space: nowrap; }
@@ -74,7 +74,7 @@
   .dd-sep { height: 1px; background: var(--line); margin: 6px 4px; }
 
   /* Eigener Kalender */
-  .dp-pop { position: absolute; top: calc(100% + 6px); left: 0; z-index: 40; width: 304px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--pop); padding: 14px; animation: pop .12s ease-out; }
+  .dp-pop { position: fixed; top: 0; left: 0; z-index: 70; visibility: hidden; width: 304px; max-height: calc(100vh - 16px); overflow-y: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--pop); padding: 14px; animation: pop .12s ease-out; }
   .dp-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; font-weight: 700; }
   .dp-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; text-align: center; }
   .dp-wd { font-size: 12px; font-weight: 600; color: var(--ink-3); padding: 4px 0 6px; }
@@ -628,6 +628,25 @@ function render() {
   $("#onb-back").classList.toggle("hidden", schritt === 1);
 }
 
+// Offene Menüs und den Kalender so platzieren, dass sie nie aus dem Fenster ragen:
+// erst unter dem Feld, sonst darüber, sonst am Fensterrand (dann scrollt das Popup in sich)
+function platzieren() {
+  document.querySelectorAll(".dd-menu, .dp-pop").forEach((pop) => {
+    const btn = pop.parentElement.querySelector("[data-dd-toggle]"); if (!btn) return;
+    const r = btn.getBoundingClientRect(), m = 8, abst = 6, vw = innerWidth, vh = innerHeight;
+    if (pop.classList.contains("dd-menu")) pop.style.minWidth = r.width + "px";
+    pop.style.maxHeight = vh - 2 * m + "px";
+    const h = pop.offsetHeight, w = pop.offsetWidth;
+    let top = r.bottom + abst;
+    if (top + h > vh - m) top = r.top - abst - h >= m ? r.top - abst - h : Math.max(m, vh - m - h);
+    let left = pop.classList.contains("right") ? r.right - w : r.left;
+    left = Math.min(Math.max(m, left), vw - w - m);
+    pop.style.top = top + "px"; pop.style.left = left + "px"; pop.style.visibility = "visible";
+  });
+}
+addEventListener("resize", platzieren);
+addEventListener("scroll", platzieren, true);
+
 // Nur die eigenen Steuerelemente neu zeichnen (z. B. beim Öffnen), damit Eingabefelder ihren Fokus behalten
 function renderDropdowns() {
   $("#dd-project-host").innerHTML = dropdown("project", [{ value: "all", label: t("board.all"), icon: "board" }, ...s.projects.map((p) => ({ value: p.id, label: p.name, icon: "folder" })), { sep: true }, { value: "__neu", label: t("board.newProject"), icon: "plus" }], s.currentProject, { testid: "project-select", compact: true });
@@ -638,6 +657,7 @@ function renderDropdowns() {
   $("#dd-tproject-host").innerHTML = dropdown("tproject", s.projects.map((p) => ({ value: p.id, label: p.name, icon: "folder" })), entwurf.project, { testid: "task-project" });
   $("#dp-due-host").innerHTML = kalender("due", entwurf.due, "task-due");
   $("#prio-seg").innerHTML = ["hoch", "mittel", "niedrig"].map((p) => `<button type="button" role="radio" aria-checked="${entwurf.prio === p}" class="${entwurf.prio === p ? "on" : ""}" data-prio="${p}" data-testid="task-prio-${p}"><span class="prio-${p}">${icon("flag")}</span>${t("prio." + p)}</button>`).join("");
+  platzieren();
 }
 
 function aufgabeHtml(a) {
