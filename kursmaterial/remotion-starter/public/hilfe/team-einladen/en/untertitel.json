@@ -1,0 +1,1242 @@
+[
+ {
+  "wort": "Don't",
+  "start": 0.0,
+  "ende": 0.28
+ },
+ {
+  "wort": "want",
+  "start": 0.28,
+  "ende": 0.44
+ },
+ {
+  "wort": "to",
+  "start": 0.44,
+  "ende": 0.62
+ },
+ {
+  "wort": "work",
+  "start": 0.62,
+  "ende": 0.82
+ },
+ {
+  "wort": "on",
+  "start": 0.82,
+  "ende": 1.0
+ },
+ {
+  "wort": "your",
+  "start": 1.0,
+  "ende": 1.1
+ },
+ {
+  "wort": "board",
+  "start": 1.1,
+  "ende": 1.38
+ },
+ {
+  "wort": "alone?",
+  "start": 1.38,
+  "ende": 1.7
+ },
+ {
+  "wort": "Then",
+  "start": 2.2,
+  "ende": 2.46
+ },
+ {
+  "wort": "bring",
+  "start": 2.46,
+  "ende": 2.68
+ },
+ {
+  "wort": "your",
+  "start": 2.68,
+  "ende": 2.86
+ },
+ {
+  "wort": "team",
+  "start": 2.86,
+  "ende": 3.14
+ },
+ {
+  "wort": "in.",
+  "start": 3.14,
+  "ende": 3.34
+ },
+ {
+  "wort": "In",
+  "start": 3.92,
+  "ende": 4.1
+ },
+ {
+  "wort": "this",
+  "start": 4.1,
+  "ende": 4.34
+ },
+ {
+  "wort": "short",
+  "start": 4.34,
+  "ende": 4.6
+ },
+ {
+  "wort": "video,",
+  "start": 4.6,
+  "ende": 4.96
+ },
+ {
+  "wort": "I'll",
+  "start": 5.32,
+  "ende": 5.56
+ },
+ {
+  "wort": "show",
+  "start": 5.56,
+  "ende": 5.78
+ },
+ {
+  "wort": "you",
+  "start": 5.78,
+  "ende": 5.94
+ },
+ {
+  "wort": "how",
+  "start": 5.94,
+  "ende": 6.14
+ },
+ {
+  "wort": "to",
+  "start": 6.14,
+  "ende": 6.3
+ },
+ {
+  "wort": "invite",
+  "start": 6.3,
+  "ende": 6.62
+ },
+ {
+  "wort": "someone",
+  "start": 6.62,
+  "ende": 7.04
+ },
+ {
+  "wort": "to",
+  "start": 7.04,
+  "ende": 7.26
+ },
+ {
+  "wort": "Workpine,",
+  "start": 7.26,
+  "ende": 8.32
+ },
+ {
+  "wort": "which",
+  "start": 8.32,
+  "ende": 8.54
+ },
+ {
+  "wort": "role",
+  "start": 8.54,
+  "ende": 8.86
+ },
+ {
+  "wort": "to",
+  "start": 8.86,
+  "ende": 9.02
+ },
+ {
+  "wort": "give",
+  "start": 9.02,
+  "ende": 9.24
+ },
+ {
+  "wort": "them,",
+  "start": 9.24,
+  "ende": 9.52
+ },
+ {
+  "wort": "and",
+  "start": 9.78,
+  "ende": 10.0
+ },
+ {
+  "wort": "how",
+  "start": 10.0,
+  "ende": 10.18
+ },
+ {
+  "wort": "you",
+  "start": 10.18,
+  "ende": 10.32
+ },
+ {
+  "wort": "can",
+  "start": 10.32,
+  "ende": 10.48
+ },
+ {
+  "wort": "simply",
+  "start": 10.48,
+  "ende": 10.92
+ },
+ {
+  "wort": "share",
+  "start": 10.92,
+  "ende": 11.28
+ },
+ {
+  "wort": "a",
+  "start": 11.28,
+  "ende": 11.42
+ },
+ {
+  "wort": "link",
+  "start": 11.42,
+  "ende": 11.68
+ },
+ {
+  "wort": "instead.",
+  "start": 11.68,
+  "ende": 12.08
+ },
+ {
+  "wort": "We",
+  "start": 13.0,
+  "ende": 13.52
+ },
+ {
+  "wort": "start",
+  "start": 13.52,
+  "ende": 13.76
+ },
+ {
+  "wort": "on",
+  "start": 13.76,
+  "ende": 13.98
+ },
+ {
+  "wort": "the",
+  "start": 13.98,
+  "ende": 14.08
+ },
+ {
+  "wort": "board.",
+  "start": 14.08,
+  "ende": 14.32
+ },
+ {
+  "wort": "On",
+  "start": 14.96,
+  "ende": 15.1
+ },
+ {
+  "wort": "the",
+  "start": 15.1,
+  "ende": 15.24
+ },
+ {
+  "wort": "left,",
+  "start": 15.24,
+  "ende": 15.5
+ },
+ {
+  "wort": "in",
+  "start": 15.5,
+  "ende": 15.8
+ },
+ {
+  "wort": "the",
+  "start": 15.8,
+  "ende": 15.92
+ },
+ {
+  "wort": "sidebar,",
+  "start": 15.92,
+  "ende": 16.44
+ },
+ {
+  "wort": "you'll",
+  "start": 16.9,
+  "ende": 17.08
+ },
+ {
+  "wort": "find",
+  "start": 17.08,
+  "ende": 17.3
+ },
+ {
+  "wort": "Team.",
+  "start": 17.3,
+  "ende": 17.8
+ },
+ {
+  "wort": "One",
+  "start": 18.38,
+  "ende": 18.66
+ },
+ {
+  "wort": "click",
+  "start": 18.66,
+  "ende": 18.88
+ },
+ {
+  "wort": "on",
+  "start": 18.88,
+  "ende": 19.1
+ },
+ {
+  "wort": "it,",
+  "start": 19.1,
+  "ende": 19.28
+ },
+ {
+  "wort": "and",
+  "start": 19.6,
+  "ende": 19.82
+ },
+ {
+  "wort": "you",
+  "start": 19.82,
+  "ende": 19.94
+ },
+ {
+  "wort": "see",
+  "start": 19.94,
+  "ende": 20.16
+ },
+ {
+  "wort": "two",
+  "start": 20.16,
+  "ende": 20.5
+ },
+ {
+  "wort": "areas.",
+  "start": 20.5,
+  "ende": 21.04
+ },
+ {
+  "wort": "On",
+  "start": 22.12,
+  "ende": 22.64
+ },
+ {
+  "wort": "the",
+  "start": 22.64,
+  "ende": 22.78
+ },
+ {
+  "wort": "left",
+  "start": 22.78,
+  "ende": 23.06
+ },
+ {
+  "wort": "are",
+  "start": 23.06,
+  "ende": 23.48
+ },
+ {
+  "wort": "all",
+  "start": 23.48,
+  "ende": 23.78
+ },
+ {
+  "wort": "the",
+  "start": 23.78,
+  "ende": 23.96
+ },
+ {
+  "wort": "members",
+  "start": 23.96,
+  "ende": 24.26
+ },
+ {
+  "wort": "who",
+  "start": 24.26,
+  "ende": 24.6
+ },
+ {
+  "wort": "are",
+  "start": 24.6,
+  "ende": 24.74
+ },
+ {
+  "wort": "already",
+  "start": 24.74,
+  "ende": 25.2
+ },
+ {
+  "wort": "here.",
+  "start": 25.2,
+  "ende": 25.56
+ },
+ {
+  "wort": "In",
+  "start": 26.06,
+  "ende": 26.3
+ },
+ {
+  "wort": "our",
+  "start": 26.3,
+  "ende": 26.5
+ },
+ {
+  "wort": "case",
+  "start": 26.5,
+  "ende": 26.88
+ },
+ {
+  "wort": "that's",
+  "start": 27.04,
+  "ende": 27.28
+ },
+ {
+  "wort": "Alex,",
+  "start": 27.28,
+  "ende": 27.68
+ },
+ {
+  "wort": "Sam",
+  "start": 28.2,
+  "ende": 28.38
+ },
+ {
+  "wort": "and",
+  "start": 28.68,
+  "ende": 28.76
+ },
+ {
+  "wort": "Jo.",
+  "start": 28.76,
+  "ende": 29.76
+ },
+ {
+  "wort": "Right",
+  "start": 29.76,
+  "ende": 30.08
+ },
+ {
+  "wort": "next",
+  "start": 30.08,
+  "ende": 30.38
+ },
+ {
+  "wort": "to",
+  "start": 30.38,
+  "ende": 30.64
+ },
+ {
+  "wort": "it,",
+  "start": 30.64,
+  "ende": 30.8
+ },
+ {
+  "wort": "you",
+  "start": 31.02,
+  "ende": 31.2
+ },
+ {
+  "wort": "can",
+  "start": 31.2,
+  "ende": 31.38
+ },
+ {
+  "wort": "invite",
+  "start": 31.38,
+  "ende": 31.88
+ },
+ {
+  "wort": "new",
+  "start": 31.88,
+  "ende": 32.28
+ },
+ {
+  "wort": "people.",
+  "start": 32.28,
+  "ende": 32.64
+ },
+ {
+  "wort": "First,",
+  "start": 33.48,
+  "ende": 34.08
+ },
+ {
+  "wort": "type",
+  "start": 34.26,
+  "ende": 34.54
+ },
+ {
+  "wort": "in",
+  "start": 34.54,
+  "ende": 34.8
+ },
+ {
+  "wort": "the",
+  "start": 34.8,
+  "ende": 35.08
+ },
+ {
+  "wort": "email",
+  "start": 35.08,
+  "ende": 35.36
+ },
+ {
+  "wort": "address.",
+  "start": 35.36,
+  "ende": 35.72
+ },
+ {
+  "wort": "Let's",
+  "start": 36.56,
+  "ende": 36.88
+ },
+ {
+  "wort": "take",
+  "start": 36.88,
+  "ende": 37.02
+ },
+ {
+  "wort": "Lena,",
+  "start": 37.02,
+  "ende": 37.4
+ },
+ {
+  "wort": "so",
+  "start": 37.72,
+  "ende": 37.88
+ },
+ {
+  "wort": "lena@example.com.",
+  "start": 37.88,
+  "ende": 40.7
+ },
+ {
+  "wort": "Below",
+  "start": 41.92,
+  "ende": 42.26
+ },
+ {
+  "wort": "that,",
+  "start": 42.26,
+  "ende": 42.64
+ },
+ {
+  "wort": "you",
+  "start": 42.86,
+  "ende": 42.96
+ },
+ {
+  "wort": "pick",
+  "start": 42.96,
+  "ende": 43.18
+ },
+ {
+  "wort": "the",
+  "start": 43.18,
+  "ende": 43.38
+ },
+ {
+  "wort": "role.",
+  "start": 43.38,
+  "ende": 43.62
+ },
+ {
+  "wort": "Look,",
+  "start": 44.3,
+  "ende": 44.44
+ },
+ {
+  "wort": "there",
+  "start": 44.82,
+  "ende": 45.02
+ },
+ {
+  "wort": "are",
+  "start": 45.02,
+  "ende": 45.14
+ },
+ {
+  "wort": "three.",
+  "start": 45.14,
+  "ende": 45.44
+ },
+ {
+  "wort": "A",
+  "start": 46.12,
+  "ende": 46.28
+ },
+ {
+  "wort": "member",
+  "start": 46.28,
+  "ende": 46.56
+ },
+ {
+  "wort": "can",
+  "start": 46.56,
+  "ende": 46.96
+ },
+ {
+  "wort": "create",
+  "start": 46.96,
+  "ende": 47.42
+ },
+ {
+  "wort": "and",
+  "start": 47.42,
+  "ende": 47.7
+ },
+ {
+  "wort": "edit",
+  "start": 47.7,
+  "ende": 47.96
+ },
+ {
+  "wort": "tasks.",
+  "start": 47.96,
+  "ende": 48.44
+ },
+ {
+  "wort": "An",
+  "start": 49.16,
+  "ende": 49.32
+ },
+ {
+  "wort": "admin",
+  "start": 49.32,
+  "ende": 49.64
+ },
+ {
+  "wort": "can",
+  "start": 49.64,
+  "ende": 50.1
+ },
+ {
+  "wort": "do",
+  "start": 50.1,
+  "ende": 50.26
+ },
+ {
+  "wort": "everything,",
+  "start": 50.26,
+  "ende": 50.82
+ },
+ {
+  "wort": "including",
+  "start": 51.2,
+  "ende": 51.64
+ },
+ {
+  "wort": "managing",
+  "start": 51.64,
+  "ende": 52.22
+ },
+ {
+  "wort": "other",
+  "start": 52.22,
+  "ende": 52.66
+ },
+ {
+  "wort": "members.",
+  "start": 52.66,
+  "ende": 53.06
+ },
+ {
+  "wort": "And",
+  "start": 53.8,
+  "ende": 54.02
+ },
+ {
+  "wort": "a",
+  "start": 54.02,
+  "ende": 54.16
+ },
+ {
+  "wort": "guest",
+  "start": 54.16,
+  "ende": 54.46
+ },
+ {
+  "wort": "can",
+  "start": 54.46,
+  "ende": 54.76
+ },
+ {
+  "wort": "only",
+  "start": 54.76,
+  "ende": 55.22
+ },
+ {
+  "wort": "read",
+  "start": 55.22,
+  "ende": 55.58
+ },
+ {
+  "wort": "and",
+  "start": 55.58,
+  "ende": 55.86
+ },
+ {
+  "wort": "comment.",
+  "start": 55.86,
+  "ende": 56.24
+ },
+ {
+  "wort": "That's",
+  "start": 56.94,
+  "ende": 57.24
+ },
+ {
+  "wort": "actually",
+  "start": 57.24,
+  "ende": 57.66
+ },
+ {
+  "wort": "handy",
+  "start": 57.66,
+  "ende": 58.06
+ },
+ {
+  "wort": "for",
+  "start": 58.06,
+  "ende": 58.3
+ },
+ {
+  "wort": "clients.",
+  "start": 58.3,
+  "ende": 58.78
+ },
+ {
+  "wort": "For",
+  "start": 60.12,
+  "ende": 60.26
+ },
+ {
+  "wort": "Lena,",
+  "start": 60.26,
+  "ende": 60.48
+ },
+ {
+  "wort": "member",
+  "start": 60.94,
+  "ende": 61.08
+ },
+ {
+  "wort": "is",
+  "start": 61.08,
+  "ende": 61.32
+ },
+ {
+  "wort": "totally",
+  "start": 61.32,
+  "ende": 61.62
+ },
+ {
+  "wort": "fine.",
+  "start": 61.62,
+  "ende": 61.96
+ },
+ {
+  "wort": "So",
+  "start": 62.44,
+  "ende": 62.7
+ },
+ {
+  "wort": "I",
+  "start": 62.7,
+  "ende": 62.82
+ },
+ {
+  "wort": "click",
+  "start": 62.82,
+  "ende": 62.94
+ },
+ {
+  "wort": "on",
+  "start": 62.94,
+  "ende": 63.14
+ },
+ {
+  "wort": "member",
+  "start": 63.14,
+  "ende": 63.44
+ },
+ {
+  "wort": "and",
+  "start": 63.78,
+  "ende": 64.02
+ },
+ {
+  "wort": "then",
+  "start": 64.02,
+  "ende": 64.24
+ },
+ {
+  "wort": "on",
+  "start": 64.24,
+  "ende": 64.4
+ },
+ {
+  "wort": "send",
+  "start": 64.4,
+  "ende": 64.66
+ },
+ {
+  "wort": "invite.",
+  "start": 64.66,
+  "ende": 65.02
+ },
+ {
+  "wort": "There",
+  "start": 66.08,
+  "ende": 66.62
+ },
+ {
+  "wort": "we",
+  "start": 66.62,
+  "ende": 66.74
+ },
+ {
+  "wort": "go,",
+  "start": 66.74,
+  "ende": 66.94
+ },
+ {
+  "wort": "a",
+  "start": 67.38,
+  "ende": 67.5
+ },
+ {
+  "wort": "short",
+  "start": 67.5,
+  "ende": 67.7
+ },
+ {
+  "wort": "confirmation",
+  "start": 67.7,
+  "ende": 68.2
+ },
+ {
+  "wort": "pops",
+  "start": 68.2,
+  "ende": 68.7
+ },
+ {
+  "wort": "up",
+  "start": 68.7,
+  "ende": 68.98
+ },
+ {
+  "wort": "at",
+  "start": 68.98,
+  "ende": 69.14
+ },
+ {
+  "wort": "the",
+  "start": 69.14,
+  "ende": 69.26
+ },
+ {
+  "wort": "bottom.",
+  "start": 69.26,
+  "ende": 69.54
+ },
+ {
+  "wort": "And",
+  "start": 69.96,
+  "ende": 70.3
+ },
+ {
+  "wort": "in",
+  "start": 70.3,
+  "ende": 70.4
+ },
+ {
+  "wort": "the",
+  "start": 70.4,
+  "ende": 70.52
+ },
+ {
+  "wort": "list,",
+  "start": 70.52,
+  "ende": 70.88
+ },
+ {
+  "wort": "her",
+  "start": 71.12,
+  "ende": 71.28
+ },
+ {
+  "wort": "address",
+  "start": 71.28,
+  "ende": 71.66
+ },
+ {
+  "wort": "now",
+  "start": 71.66,
+  "ende": 72.04
+ },
+ {
+  "wort": "shows",
+  "start": 72.04,
+  "ende": 72.34
+ },
+ {
+  "wort": "up",
+  "start": 72.34,
+  "ende": 72.7
+ },
+ {
+  "wort": "with",
+  "start": 72.7,
+  "ende": 72.98
+ },
+ {
+  "wort": "the",
+  "start": 72.98,
+  "ende": 73.16
+ },
+ {
+  "wort": "label",
+  "start": 73.16,
+  "ende": 73.48
+ },
+ {
+  "wort": "invited.",
+  "start": 73.48,
+  "ende": 74.12
+ },
+ {
+  "wort": "As",
+  "start": 74.96,
+  "ende": 75.2
+ },
+ {
+  "wort": "soon",
+  "start": 75.2,
+  "ende": 75.46
+ },
+ {
+  "wort": "as",
+  "start": 75.46,
+  "ende": 75.62
+ },
+ {
+  "wort": "Lena",
+  "start": 75.62,
+  "ende": 75.88
+ },
+ {
+  "wort": "opens",
+  "start": 75.88,
+  "ende": 76.36
+ },
+ {
+  "wort": "the",
+  "start": 76.36,
+  "ende": 76.56
+ },
+ {
+  "wort": "email",
+  "start": 76.56,
+  "ende": 76.9
+ },
+ {
+  "wort": "and",
+  "start": 76.9,
+  "ende": 77.28
+ },
+ {
+  "wort": "clicks",
+  "start": 77.28,
+  "ende": 77.56
+ },
+ {
+  "wort": "the",
+  "start": 77.56,
+  "ende": 77.8
+ },
+ {
+  "wort": "link,",
+  "start": 77.8,
+  "ende": 78.1
+ },
+ {
+  "wort": "she's",
+  "start": 78.46,
+  "ende": 78.82
+ },
+ {
+  "wort": "on",
+  "start": 78.82,
+  "ende": 79.0
+ },
+ {
+  "wort": "the",
+  "start": 79.0,
+  "ende": 79.12
+ },
+ {
+  "wort": "board.",
+  "start": 79.12,
+  "ende": 79.42
+ },
+ {
+  "wort": "By",
+  "start": 80.28,
+  "ende": 80.74
+ },
+ {
+  "wort": "the",
+  "start": 80.74,
+  "ende": 80.84
+ },
+ {
+  "wort": "way,",
+  "start": 80.84,
+  "ende": 81.04
+ },
+ {
+  "wort": "you",
+  "start": 81.48,
+  "ende": 81.62
+ },
+ {
+  "wort": "can",
+  "start": 81.62,
+  "ende": 81.76
+ },
+ {
+  "wort": "also",
+  "start": 81.76,
+  "ende": 82.08
+ },
+ {
+  "wort": "invite",
+  "start": 82.08,
+  "ende": 82.44
+ },
+ {
+  "wort": "people",
+  "start": 82.44,
+  "ende": 82.88
+ },
+ {
+  "wort": "without",
+  "start": 82.88,
+  "ende": 83.56
+ },
+ {
+  "wort": "any",
+  "start": 83.56,
+  "ende": 83.96
+ },
+ {
+  "wort": "email.",
+  "start": 83.96,
+  "ende": 84.36
+ },
+ {
+  "wort": "Below,",
+  "start": 84.96,
+  "ende": 85.28
+ },
+ {
+  "wort": "there's",
+  "start": 85.66,
+  "ende": 85.88
+ },
+ {
+  "wort": "an",
+  "start": 85.88,
+  "ende": 85.98
+ },
+ {
+  "wort": "invite",
+  "start": 85.98,
+  "ende": 86.26
+ },
+ {
+  "wort": "link.",
+  "start": 86.26,
+  "ende": 86.7
+ },
+ {
+  "wort": "Click",
+  "start": 87.18,
+  "ende": 87.28
+ },
+ {
+  "wort": "copy",
+  "start": 87.28,
+  "ende": 87.66
+ },
+ {
+  "wort": "and",
+  "start": 88.22,
+  "ende": 88.3
+ },
+ {
+  "wort": "just",
+  "start": 88.3,
+  "ende": 88.62
+ },
+ {
+  "wort": "send",
+  "start": 88.62,
+  "ende": 88.92
+ },
+ {
+  "wort": "the",
+  "start": 88.92,
+  "ende": 89.12
+ },
+ {
+  "wort": "link",
+  "start": 89.12,
+  "ende": 89.36
+ },
+ {
+  "wort": "to",
+  "start": 89.36,
+  "ende": 89.54
+ },
+ {
+  "wort": "your",
+  "start": 89.54,
+  "ende": 89.7
+ },
+ {
+  "wort": "team",
+  "start": 89.7,
+  "ende": 90.02
+ },
+ {
+  "wort": "in",
+  "start": 90.02,
+  "ende": 90.46
+ },
+ {
+  "wort": "your",
+  "start": 90.46,
+  "ende": 90.6
+ },
+ {
+  "wort": "chat.",
+  "start": 90.6,
+  "ende": 90.9
+ },
+ {
+  "wort": "And",
+  "start": 91.8,
+  "ende": 92.4
+ },
+ {
+  "wort": "that's",
+  "start": 92.4,
+  "ende": 92.7
+ },
+ {
+  "wort": "it.",
+  "start": 92.7,
+  "ende": 92.88
+ },
+ {
+  "wort": "Quick",
+  "start": 93.54,
+  "ende": 93.72
+ },
+ {
+  "wort": "recap:",
+  "start": 93.72,
+  "ende": 94.16
+ },
+ {
+  "wort": "open",
+  "start": 94.7,
+  "ende": 95.04
+ },
+ {
+  "wort": "Team,",
+  "start": 95.04,
+  "ende": 95.36
+ },
+ {
+  "wort": "enter",
+  "start": 95.84,
+  "ende": 96.06
+ },
+ {
+  "wort": "the",
+  "start": 96.06,
+  "ende": 96.24
+ },
+ {
+  "wort": "address,",
+  "start": 96.24,
+  "ende": 96.58
+ },
+ {
+  "wort": "pick",
+  "start": 97.14,
+  "ende": 97.3
+ },
+ {
+  "wort": "a",
+  "start": 97.3,
+  "ende": 97.46
+ },
+ {
+  "wort": "role,",
+  "start": 97.46,
+  "ende": 97.72
+ },
+ {
+  "wort": "send.",
+  "start": 98.14,
+  "ende": 98.46
+ },
+ {
+  "wort": "Or",
+  "start": 99.1,
+  "ende": 99.28
+ },
+ {
+  "wort": "just",
+  "start": 99.28,
+  "ende": 99.58
+ },
+ {
+  "wort": "share",
+  "start": 99.58,
+  "ende": 99.84
+ },
+ {
+  "wort": "the",
+  "start": 99.84,
+  "ende": 99.98
+ },
+ {
+  "wort": "link.",
+  "start": 99.98,
+  "ende": 100.24
+ },
+ {
+  "wort": "Have",
+  "start": 100.74,
+  "ende": 100.88
+ },
+ {
+  "wort": "fun",
+  "start": 100.88,
+  "ende": 101.2
+ },
+ {
+  "wort": "working",
+  "start": 101.2,
+  "ende": 101.54
+ },
+ {
+  "wort": "together!",
+  "start": 101.54,
+  "ende": 101.92
+ }
+]

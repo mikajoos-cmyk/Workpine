@@ -1,0 +1,124 @@
+{
+  "bpm": 120,
+  "beatsProTakt": 4,
+  "musik": "promo/musik.wav",
+  "link": "workpine.joos-soft-solutions.de",
+  "szenen": [
+    {
+      "typ": "hook",
+      "takte": 1,
+      "text": {
+        "de": "Zu viele Aufgaben?",
+        "en": "Too many tasks?"
+      }
+    },
+    {
+      "typ": "hook",
+      "takte": 1,
+      "text": {
+        "de": "Zu viele Chats?",
+        "en": "Too many chats?"
+      }
+    },
+    {
+      "typ": "logo",
+      "takte": 2,
+      "text": {
+        "de": "Workpine bringt Ordnung ins Team.",
+        "en": "Workpine keeps your team in sync."
+      }
+    },
+    {
+      "typ": "screen",
+      "takte": 3,
+      "bild": "promo/board-{lang}.png",
+      "text": {
+        "de": "Alle Aufgaben auf einem Board",
+        "en": "Every task on one board"
+      },
+      "fokus": {
+        "x": 300,
+        "y": 150,
+        "w": 1300,
+        "h": 760
+      },
+      "fokusHoch": {
+        "x": 270,
+        "y": 140,
+        "w": 620,
+        "h": 742
+      }
+    },
+    {
+      "typ": "screen",
+      "takte": 2,
+      "bild": "promo/aufgabe-{lang}.png",
+      "text": {
+        "de": "In Sekunden angelegt",
+        "en": "Created in seconds"
+      },
+      "fokus": {
+        "x": 560,
+        "y": 160,
+        "w": 800,
+        "h": 760
+      },
+      "fokusHoch": {
+        "x": 600,
+        "y": 150,
+        "w": 720,
+        "h": 862
+      }
+    },
+    {
+      "typ": "screen",
+      "takte": 2,
+      "bild": "promo/team-{lang}.png",
+      "text": {
+        "de": "Team mit einem Link einladen",
+        "en": "Invite your team with one link"
+      },
+      "fokus": {
+        "x": 280,
+        "y": 120,
+        "w": 1100,
+        "h": 640
+      },
+      "fokusHoch": {
+        "x": 1160,
+        "y": 90,
+        "w": 740,
+        "h": 886
+      }
+    },
+    {
+      "typ": "screen",
+      "takte": 2,
+      "bild": "promo/dunkel-{lang}.png",
+      "text": {
+        "de": "Hell oder dunkel. Deutsch oder Englisch.",
+        "en": "Light or dark. English or German."
+      },
+      "fokus": {
+        "x": 300,
+        "y": 150,
+        "w": 1300,
+        "h": 760
+      },
+      "fokusHoch": {
+        "x": 270,
+        "y": 140,
+        "w": 620,
+        "h": 742
+      }
+    },
+    {
+      "typ": "cta",
+      "takte": 2,
+      "text": {
+        "de": "Jetzt kostenlos ausprobieren",
+        "en": "Try it free today"
+      }
+    }
+  ]
+}

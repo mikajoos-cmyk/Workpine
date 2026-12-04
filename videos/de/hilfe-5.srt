@@ -1,0 +1,35 @@
+1
+00:00:02,500 --> 00:00:04,200
+Du willst deine Aufgaben in Excel
+
+2
+00:00:04,200 --> 00:00:05,660
+weiterbearbeiten?
+
+3
+00:00:05,660 --> 00:00:06,180
+Kein Problem.
+
+4
+00:00:07,260 --> 00:00:08,620
+Öffne die Einstellungen.
+
+5
+00:00:09,140 --> 00:00:11,240
+Unter Daten findest du den Export als
+
+6
+00:00:11,240 --> 00:00:13,220
+CSV-Datei.
+
+7
+00:00:13,220 --> 00:00:16,240
+Ein Klick auf Herunterladen, und die Datei
+
+8
+00:00:16,240 --> 00:00:18,560
+mit allen Aufgaben, Zuständigen und
+
+9
+00:00:18,560 --> 00:00:21,140
+Terminen landet in deinem Download-Ordner.

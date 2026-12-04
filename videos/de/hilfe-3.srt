@@ -1,0 +1,43 @@
+1
+00:00:02,500 --> 00:00:05,040
+Um jemanden einzuladen, öffne links den
+
+2
+00:00:05,040 --> 00:00:05,780
+Bereich Team.
+
+3
+00:00:05,780 --> 00:00:09,560
+Trag die E-Mail-Adresse ein und wähl eine
+
+4
+00:00:09,560 --> 00:00:09,840
+Rolle.
+
+5
+00:00:10,480 --> 00:00:12,840
+Mitglieder dürfen Aufgaben bearbeiten,
+
+6
+00:00:13,360 --> 00:00:14,660
+Gäste nur lesen.
+
+7
+00:00:14,660 --> 00:00:17,440
+Klick auf Einladung senden.
+
+8
+00:00:17,820 --> 00:00:19,460
+Die Person steht jetzt mit dem Hinweis
+
+9
+00:00:19,460 --> 00:00:21,160
+Eingeladen in der Liste.
+
+10
+00:00:22,380 --> 00:00:23,840
+Oder du kopierst einfach den
+
+11
+00:00:23,840 --> 00:00:26,160
+Einladungslink und schickst ihn im Chat.

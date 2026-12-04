@@ -1,0 +1,208 @@
+{
+  "beschreibung": "Projekt 3: sechs Hilfevideos aus EINER Datei (Lektion 7.1). appStand: Wenn sich ein Bereich der App ändert, das Datum hier erhöhen – serie.mjs erzeugt dann nur die Videos neu, die diesen Bereich zeigen (Lektion 7.2).",
+  "appStand": {
+    "onboarding": "2026-12-04",
+    "board": "2026-12-04",
+    "team": "2026-12-04",
+    "projekte": "2026-12-04",
+    "einstellungen": "2026-12-04"
+  },
+  "gemeinsam": {
+    "kapitel": { "de": "Hilfe · Workpine", "en": "Help · Workpine" },
+    "link": "workpine.joos-soft-solutions.de",
+    "untertitelImBild": true
+  },
+  "videos": [
+    {
+      "nr": 1,
+      "id": "hilfe-1",
+      "bereiche": ["onboarding", "board"],
+      "titel": { "de": "Registrieren und loslegen", "en": "Sign up and get started" },
+      "abspann": { "de": "Willkommen bei Workpine!", "en": "Welcome to Workpine!" },
+      "sprechtext": {
+        "de": [
+          "Willkommen bei Workpine! In drei kurzen Schritten ist dein Board startklar.",
+          "Zuerst fragt Workpine nach deinem Namen. Ich tippe Mika ein und klicke auf Weiter.",
+          "Im zweiten Schritt kommt der Name deines Teams, bei mir Studio Süd. Wieder Weiter.",
+          "Und zum Schluss dein erstes Projekt, zum Beispiel Frühjahrskampagne. Ein Klick auf Los geht's, und schon bist du auf deinem Board.",
+          "Übrigens: Wenn du erst mal nur schauen willst, klick im ersten Schritt einfach auf Überspringen. Dann startest du mit Beispieldaten."
+        ],
+        "en": [
+          "Welcome to Workpine! In three quick steps, your board is ready to go.",
+          "First, Workpine asks for your name. I type in Mika and click next.",
+          "In the second step, you enter your team name, in my case South Studio. Next again.",
+          "And finally your first project, for example spring campaign. One click on let's go, and you're on your board.",
+          "By the way, if you just want to look around first, click skip in the first step. Then you start with sample data."
+        ]
+      },
+      "drehbuch": {
+        "start": "onboarding",
+        "schritte": [
+          { "bei": { "de": "@Namen", "en": "@name" }, "in": "onb-name", "tippe": "Mika", "zoom": "onb-name", "zoomDauer": 3 },
+          { "bei": { "de": "@Weiter", "en": "@next" }, "klick": "onb-next" },
+          { "bei": { "de": "@Studio", "en": "@South" }, "in": "onb-team", "tippe": { "de": "Studio Süd", "en": "South Studio" } },
+          { "bei": { "de": "@Weiter#2", "en": "@next#2" }, "klick": "onb-next" },
+          { "bei": { "de": "@Frühjahrskampagne", "en": "@spring" }, "in": "onb-project", "tippe": { "de": "Frühjahrskampagne", "en": "Spring campaign" } },
+          { "bei": { "de": "@Klick auf Los", "en": "@click#2" }, "klick": "onb-next" },
+          { "bei": { "de": "@Board#2", "en": "@board#2" }, "hervorheben": "board-title", "dauer": 2.5 }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "id": "hilfe-2",
+      "bereiche": ["board"],
+      "titel": { "de": "Aufgaben anlegen und verschieben", "en": "Create and move tasks" },
+      "abspann": { "de": "So behältst du alles im Blick.", "en": "That's how you stay on top of things." },
+      "sprechtext": {
+        "de": [
+          "So legst du eine neue Aufgabe an. Klick oben rechts auf Neue Aufgabe.",
+          "Gib einen Titel ein, zum Beispiel Newsletter schreiben. Darunter wählst du, wer zuständig ist, ich nehme Sam.",
+          "Dann das Fälligkeitsdatum im Kalender, sagen wir der zweiundzwanzigste. Und die Priorität, hier Hoch. Speichern, fertig.",
+          "Fängst du mit einer Aufgabe an, klick auf Starten. Sie wandert in die Spalte In Arbeit.",
+          "Und ist sie erledigt, hakst du sie einfach ab. Zack, schon steht sie bei Erledigt."
+        ],
+        "en": [
+          "Here's how to create a new task. Click new task in the top right corner.",
+          "Enter a title, for example write newsletter. Below that, you choose who's responsible, I'll pick Sam.",
+          "Then the due date in the calendar, let's say the twenty second. And the priority, here high. Save, done.",
+          "When you start working on a task, click start. It moves to the in progress column.",
+          "And once it's finished, just tick it off. There you go, it's now under done."
+        ]
+      },
+      "drehbuch": {
+        "start": "demo",
+        "schritte": [
+          { "bei": { "de": "@Neue Aufgabe#2", "en": "@new task#2" }, "klick": "new-task" },
+          { "bei": { "de": "@Titel", "en": "@title" }, "in": "task-title", "tippe": { "de": "Newsletter schreiben", "en": "Write newsletter" } },
+          { "bei": { "de": "@zuständig", "en": "@responsible" }, "klick": "task-owner" },
+          { "bei": { "de": "@Sam", "en": "@Sam" }, "klick": "task-owner-opt-1" },
+          { "bei": { "de": "@Kalender", "en": "@calendar" }, "klick": "task-due", "zoom": { "x": 560, "y": 300, "w": 800, "h": 600 }, "zoomDauer": 3.5 },
+          { "bei": { "de": "@sagen wir+0.6", "en": "@let's say+0.6" }, "klick": "day-2026-12-22" },
+          { "bei": { "de": "@Hoch", "en": "@high" }, "klick": "task-prio-hoch" },
+          { "bei": { "de": "@Speichern", "en": "@Save" }, "klick": "task-save" },
+          { "bei": { "de": "@Starten", "en": "@start#2" }, "klick": "start-t2" },
+          { "bei": { "de": "@hakst-0.2", "en": "@tick-0.2" }, "klick": "check-t1" }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "id": "hilfe-3",
+      "bereiche": ["team"],
+      "titel": { "de": "Team einladen", "en": "Invite your team" },
+      "abspann": { "de": "Gemeinsam geht's leichter.", "en": "Better together." },
+      "sprechtext": {
+        "de": [
+          "Um jemanden einzuladen, öffne links den Bereich Team.",
+          "Trag die E-Mail-Adresse ein und wähl eine Rolle. Mitglieder dürfen Aufgaben bearbeiten, Gäste nur lesen.",
+          "Klick auf Einladung senden. Die Person steht jetzt mit dem Hinweis Eingeladen in der Liste.",
+          "Oder du kopierst einfach den Einladungslink und schickst ihn im Chat."
+        ],
+        "en": [
+          "To invite someone, open the team area on the left.",
+          "Enter the email address and pick a role. Members can edit tasks, guests can only read.",
+          "Click send invite. The person now shows up in the list, marked as invited.",
+          "Or you simply copy the invite link and send it in your chat."
+        ]
+      },
+      "drehbuch": {
+        "start": "demo",
+        "schritte": [
+          { "bei": { "de": "@Team", "en": "@team" }, "klick": "nav-team" },
+          { "bei": { "de": "@E-Mail-Adresse", "en": "@email" }, "in": "invite-email", "tippe": { "de": "lena@beispiel.de", "en": "lena@example.com" } },
+          { "bei": { "de": "@Rolle", "en": "@role" }, "klick": "invite-role" },
+          { "bei": { "de": "@Mitglieder", "en": "@Members" }, "klick": "invite-role-opt-0" },
+          { "bei": { "de": "@Einladung senden", "en": "@send invite" }, "klick": "send-invite" },
+          { "bei": { "de": "@Liste", "en": "@list" }, "hervorheben": "member-list", "dauer": 2.5 },
+          { "bei": { "de": "@kopierst", "en": "@copy" }, "klick": "copy-link" }
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "id": "hilfe-4",
+      "bereiche": ["projekte", "board"],
+      "titel": { "de": "Projekte verwalten", "en": "Manage projects" },
+      "abspann": { "de": "Jedes Projekt an seinem Platz.", "en": "Every project in its place." },
+      "sprechtext": {
+        "de": [
+          "Deine Projekte findest du links in der Seitenleiste. Ein Klick wechselt das Board, hier zum Beispiel zu Newsletter Januar.",
+          "Ein neues Projekt legst du mit Neues Projekt an. Name eintippen, Sommerfest, und anlegen.",
+          "Und willst du alles auf einmal sehen, klick auf Alle Projekte. Dann zeigt das Board die Aufgaben aus allen Projekten."
+        ],
+        "en": [
+          "You'll find your projects in the sidebar on the left. One click switches the board, here for example to January newsletter.",
+          "To create a new project, click new project. Type in a name, summer party, and create it.",
+          "And if you want to see everything at once, click all projects. Then the board shows the tasks from every project."
+        ]
+      },
+      "drehbuch": {
+        "start": "demo",
+        "schritte": [
+          { "bei": { "de": "@Seitenleiste", "en": "@sidebar" }, "hervorheben": "project-list", "dauer": 2 },
+          { "bei": { "de": "@Newsletter", "en": "@January" }, "klick": "project-p2" },
+          { "bei": { "de": "@Neues Projekt#2", "en": "@new project#2" }, "klick": "new-project" },
+          { "bei": { "de": "@Sommerfest", "en": "@summer" }, "in": "project-name", "tippe": { "de": "Sommerfest", "en": "Summer party" } },
+          { "bei": { "de": "@anlegen", "en": "@create#2" }, "klick": "project-save" },
+          { "bei": { "de": "@Alle Projekte", "en": "@all projects" }, "klick": "project-all" }
+        ]
+      }
+    },
+    {
+      "nr": 5,
+      "id": "hilfe-5",
+      "bereiche": ["einstellungen"],
+      "titel": { "de": "Daten exportieren", "en": "Export your data" },
+      "abspann": { "de": "Deine Daten gehören dir.", "en": "Your data belongs to you." },
+      "sprechtext": {
+        "de": [
+          "Du willst deine Aufgaben in Excel weiterbearbeiten? Kein Problem.",
+          "Öffne die Einstellungen. Unter Daten findest du den Export als CSV-Datei.",
+          "Ein Klick auf Herunterladen, und die Datei mit allen Aufgaben, Zuständigen und Terminen landet in deinem Download-Ordner."
+        ],
+        "en": [
+          "Want to keep working on your tasks in Excel? No problem.",
+          "Open the settings. Under data, you'll find the export as a CSV file.",
+          "One click on download, and the file with all tasks, owners and due dates lands in your downloads folder."
+        ]
+      },
+      "drehbuch": {
+        "start": "demo",
+        "schritte": [
+          { "bei": { "de": "@Einstellungen", "en": "@settings" }, "klick": "nav-settings" },
+          { "bei": { "de": "@Export", "en": "@export" }, "zoom": "export-csv", "zoomDauer": 5, "hervorheben": "export-csv", "dauer": 2 },
+          { "bei": { "de": "@Herunterladen", "en": "@download" }, "klick": "export-csv" }
+        ]
+      }
+    },
+    {
+      "nr": 6,
+      "id": "hilfe-6",
+      "bereiche": ["einstellungen"],
+      "titel": { "de": "Sprache und Design ändern", "en": "Change language and theme" },
+      "abspann": { "de": "Workpine, ganz wie du magst.", "en": "Workpine, just the way you like it." },
+      "sprechtext": {
+        "de": [
+          "Workpine spricht Deutsch und Englisch. Öffne dazu die Einstellungen.",
+          "Unter Sprache klickst du auf English, und die ganze Oberfläche ist sofort auf Englisch. Zurück geht's genauso mit Deutsch.",
+          "Arbeitest du lieber abends? Dann schalte das dunkle Design ein. Schont die Augen und sieht ehrlich gesagt ziemlich gut aus."
+        ],
+        "en": [
+          "Workpine speaks English and German. To switch, open the settings.",
+          "Under language, click Deutsch, and the whole interface switches to German right away. Going back works the same way with English.",
+          "Do you prefer working at night? Then turn on dark mode. It's easy on the eyes and honestly looks pretty good."
+        ]
+      },
+      "drehbuch": {
+        "start": "demo",
+        "schritte": [
+          { "bei": { "de": "@Einstellungen", "en": "@settings" }, "klick": "nav-settings" },
+          { "bei": { "de": "@English", "en": "@Deutsch" }, "klick": { "de": "lang-en", "en": "lang-de" } },
+          { "bei": { "de": "@Deutsch#2", "en": "@English#2" }, "klick": { "de": "lang-de", "en": "lang-en" } },
+          { "bei": { "de": "@dunkle", "en": "@dark" }, "klick": "dark-switch" }
+        ]
+      }
+    }
+  ]
+}

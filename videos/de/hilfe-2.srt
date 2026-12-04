@@ -1,0 +1,63 @@
+1
+00:00:02,500 --> 00:00:04,400
+So legst du eine neue Aufgabe an.
+
+2
+00:00:04,880 --> 00:00:07,100
+Klick oben rechts auf Neue Aufgabe.
+
+3
+00:00:08,320 --> 00:00:10,380
+Gib einen Titel ein, zum Beispiel
+
+4
+00:00:10,380 --> 00:00:11,660
+Newsletter schreiben.
+
+5
+00:00:12,400 --> 00:00:14,900
+Darunter wählst du, wer zuständig ist, ich
+
+6
+00:00:14,900 --> 00:00:15,460
+nehme Sam.
+
+7
+00:00:16,800 --> 00:00:18,760
+Dann das Fälligkeitsdatum im Kalender,
+
+8
+00:00:19,240 --> 00:00:21,860
+sagen wir der zweiundzwanzigste.
+
+9
+00:00:21,860 --> 00:00:24,380
+Und die Priorität, hier Hoch.
+
+10
+00:00:25,220 --> 00:00:26,800
+Speichern, fertig.
+
+11
+00:00:27,860 --> 00:00:30,300
+Fängst du mit einer Aufgabe an, klick auf
+
+12
+00:00:30,300 --> 00:00:30,860
+Starten.
+
+13
+00:00:30,860 --> 00:00:33,580
+Sie wandert in die Spalte In Arbeit.
+
+14
+00:00:34,620 --> 00:00:37,060
+Und ist sie erledigt, hakst du sie einfach
+
+15
+00:00:37,060 --> 00:00:37,360
+ab.
+
+16
+00:00:37,800 --> 00:00:39,880
+Zack, schon steht sie bei Erledigt.

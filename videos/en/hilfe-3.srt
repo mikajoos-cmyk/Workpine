@@ -1,0 +1,39 @@
+1
+00:00:02,500 --> 00:00:05,380
+To invite someone, open the team area on
+
+2
+00:00:05,380 --> 00:00:05,820
+the left.
+
+3
+00:00:07,060 --> 00:00:09,180
+Enter the email address and pick a role.
+
+4
+00:00:09,840 --> 00:00:12,640
+Members can edit tasks, guests can only
+
+5
+00:00:12,640 --> 00:00:12,980
+read.
+
+6
+00:00:14,200 --> 00:00:15,320
+Click send invite.
+
+7
+00:00:15,960 --> 00:00:17,800
+The person now shows up in the list,
+
+8
+00:00:17,800 --> 00:00:19,340
+marked as invited.
+
+9
+00:00:20,360 --> 00:00:22,620
+Or you simply copy the invite link and
+
+10
+00:00:22,620 --> 00:00:23,580
+send it in your chat.

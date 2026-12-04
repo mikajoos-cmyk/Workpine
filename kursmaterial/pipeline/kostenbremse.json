@@ -1,0 +1,5 @@
+{
+  "budget_usd": 5.0,
+  "baseline_spent_usd": null,
+  "hinweis": "Verbrauch = bisheriger Fish-Verbrauch minus baseline. baseline wird beim ersten Lauf automatisch gesetzt."
+}

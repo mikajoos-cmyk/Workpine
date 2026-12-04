@@ -1,0 +1,12 @@
+{
+  "bpm": 120,
+  "beatsProTakt": 4,
+  "musik": "promo/musik.wav",
+  "link": "deine-seite.de",
+  "szenen": [
+    { "typ": "hook", "takte": 1, "text": { "de": "Frage, die weh tut?", "en": "A question that hurts?" } },
+    { "typ": "logo", "takte": 2, "text": { "de": "Dein Produkt in einem Satz.", "en": "Your product in one sentence." } },
+    { "typ": "screen", "takte": 3, "bild": "promo/bildschirm-{lang}.png", "text": { "de": "Vorteil eins", "en": "Benefit one" }, "fokus": { "x": 300, "y": 150, "w": 1300, "h": 760 } },
+    { "typ": "cta", "takte": 2, "text": { "de": "Jetzt ausprobieren", "en": "Try it now" } }
+  ]
+}

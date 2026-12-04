@@ -1,0 +1,12 @@
+node_modules
+dist
+out
+.DS_Store
+.env
+.agents
+.claude/skills
+skills-lock.json
+# erzeugte Zwischendateien der Pipeline
+public/hilfe/**/absatz-*.wav
+public/hilfe/**/drehbuch-tippfehler.json
+public/hilfe/hilfe-*/

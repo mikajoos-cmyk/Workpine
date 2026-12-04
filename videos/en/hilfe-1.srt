@@ -1,0 +1,63 @@
+1
+00:00:02,500 --> 00:00:03,600
+Welcome to Workpine!
+
+2
+00:00:03,920 --> 00:00:06,560
+In three quick steps, your board is ready
+
+3
+00:00:06,560 --> 00:00:06,980
+to go.
+
+4
+00:00:07,900 --> 00:00:10,580
+First, Workpine asks for your name.
+
+5
+00:00:11,080 --> 00:00:13,660
+I type in Mika and click next.
+
+6
+00:00:14,360 --> 00:00:16,860
+In the second step, you enter your team
+
+7
+00:00:16,860 --> 00:00:19,340
+name, in my case South Studio.
+
+8
+00:00:19,880 --> 00:00:20,620
+Next again.
+
+9
+00:00:21,620 --> 00:00:24,260
+And finally your first project, for
+
+10
+00:00:24,260 --> 00:00:25,440
+example spring campaign.
+
+11
+00:00:26,080 --> 00:00:28,720
+One click on let's go, and you're on your
+
+12
+00:00:28,720 --> 00:00:29,040
+board.
+
+13
+00:00:29,840 --> 00:00:32,220
+By the way, if you just want to look
+
+14
+00:00:32,220 --> 00:00:34,660
+around first, click skip in the first
+
+15
+00:00:34,660 --> 00:00:35,060
+step.
+
+16
+00:00:35,620 --> 00:00:37,520
+Then you start with sample data.

@@ -1,0 +1,43 @@
+1
+00:00:02,500 --> 00:00:04,680
+Workpine speaks English and German.
+
+2
+00:00:05,300 --> 00:00:06,980
+To switch, open the settings.
+
+3
+00:00:08,320 --> 00:00:10,920
+Under language, click Deutsch, and the
+
+4
+00:00:10,920 --> 00:00:13,000
+whole interface switches to German right
+
+5
+00:00:13,000 --> 00:00:13,280
+away.
+
+6
+00:00:14,080 --> 00:00:15,980
+Going back works the same way with
+
+7
+00:00:15,980 --> 00:00:16,260
+English.
+
+8
+00:00:17,540 --> 00:00:19,100
+Do you prefer working at night?
+
+9
+00:00:19,660 --> 00:00:20,840
+Then turn on dark mode.
+
+10
+00:00:20,840 --> 00:00:23,580
+It's easy on the eyes and honestly looks
+
+11
+00:00:23,580 --> 00:00:24,180
+pretty good.

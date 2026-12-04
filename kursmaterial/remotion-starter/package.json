@@ -1,0 +1,38 @@
+{
+  "name": "workpine-videos",
+  "version": "1.0.0",
+  "description": "Remotion-Starter zum Kurs KI-Videoproduktion mit Claude Code und Remotion",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.548",
+    "@types/react": "19.3.0",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "skills": "remotion skills add",
+    "promo": "remotion render Promo-Quer out/promo-quer.mp4 && remotion render Promo-Hoch out/promo-hoch.mp4",
+    "hilfe": "remotion render Hilfevideo out/team-einladen-de.mp4 --props='{\"id\":\"team-einladen\",\"lang\":\"de\"}'",
+    "serie": "node ../pipeline/serie.mjs",
+    "lint": "eslint src && tsc"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

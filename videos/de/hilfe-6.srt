@@ -1,0 +1,39 @@
+1
+00:00:02,500 --> 00:00:04,520
+Workpine spricht Deutsch und Englisch.
+
+2
+00:00:04,520 --> 00:00:06,400
+Öffne dazu die Einstellungen.
+
+3
+00:00:07,320 --> 00:00:10,100
+Unter Sprache klickst du auf English, und
+
+4
+00:00:10,100 --> 00:00:12,320
+die ganze Oberfläche ist sofort auf
+
+5
+00:00:12,320 --> 00:00:12,860
+Englisch.
+
+6
+00:00:13,320 --> 00:00:15,320
+Zurück geht's genauso mit Deutsch.
+
+7
+00:00:16,580 --> 00:00:18,000
+Arbeitest du lieber abends?
+
+8
+00:00:18,440 --> 00:00:20,120
+Dann schalte das dunkle Design ein.
+
+9
+00:00:20,120 --> 00:00:22,900
+Schont die Augen und sieht ehrlich gesagt
+
+10
+00:00:22,900 --> 00:00:23,820
+ziemlich gut aus.
