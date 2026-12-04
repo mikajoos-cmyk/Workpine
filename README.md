@@ -8,12 +8,12 @@ Workpine ist eine kleine, erfundene Web-App: ein Aufgaben-Board für Teams. Sie 
 
 Variante 1, am einfachsten: Sag Claude Code im Terminal
 
-> Hol mir das Repo github.com/mikajoos-cmyk/workpine in meinen Ordner Kurs und starte die Demo-App.
+> Hol mir das Repo github.com/mikajoos-cmyk/Workpine in meinen Ordner Kurs und starte die Demo-App.
 
 Variante 2, von Hand:
 
 ```bash
-git clone https://github.com/mikajoos-cmyk/workpine.git
+git clone https://github.com/mikajoos-cmyk/Workpine.git
 cd workpine
 npx serve .
 ```
