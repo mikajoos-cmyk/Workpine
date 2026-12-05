@@ -36,6 +36,8 @@ with sync_playwright() as p:
     pg.click("[data-testid=send-invite]")
     pg.screenshot(path="shot_team.png")
     pg.click("[data-testid=nav-settings]"); pg.screenshot(path="shot_settings.png")
+    with pg.expect_download() as dl: pg.click("[data-testid=export-json]")
+    print("JSON-Export:", dl.value.suggested_filename)
     pg.click("[data-testid=lang-en]"); pg.click("[data-testid=dark-switch]")
     pg.wait_for_timeout(400); pg.screenshot(path="shot_settings_en_dark.png")
     pg.click("[data-testid=nav-board]")

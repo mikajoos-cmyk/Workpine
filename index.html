@@ -345,7 +345,7 @@
         <div class="panel">
           <h2 data-i18n="settings.data"></h2>
           <div class="row"><span class="ico"><svg class="icon"><use href="#i-download"/></svg></span><div class="txt"><strong data-i18n="settings.export"></strong><small data-i18n="settings.exportNote"></small></div>
-            <div class="ctl"><button class="btn" data-testid="export-csv"><span data-i18n="settings.exportBtn"></span></button></div></div>
+            <div class="ctl" style="display:flex;gap:8px"><button class="btn" data-testid="export-csv"><span data-i18n="settings.exportBtn"></span></button><button class="btn" data-testid="export-json"><span data-i18n="settings.exportJson"></span></button></div></div>
           <div class="row"><span class="ico"><svg class="icon"><use href="#i-reset"/></svg></span><div class="txt"><strong data-i18n="settings.reset"></strong><small data-i18n="settings.resetNote"></small></div>
             <div class="ctl"><button class="btn" data-testid="reset-demo"><span data-i18n="reset"></span></button></div></div>
         </div>
@@ -418,7 +418,7 @@ const TEXTE = {
     "settings.dark": "Dunkles Design", "settings.darkNote": "Angenehmer am Abend.",
     "settings.notify": "Benachrichtigungen", "settings.notifyTitle": "E-Mails von Workpine", "settings.notifyNote": "Wähle aus, worüber wir dich informieren.",
     "settings.prefMail": "Wenn mir jemand eine Aufgabe zuweist", "settings.prefDue": "Einen Tag bevor eine Aufgabe fällig ist", "settings.prefWeekly": "Wöchentliche Zusammenfassung am Montag",
-    "settings.data": "Daten", "settings.export": "Aufgaben exportieren", "settings.exportNote": "Alle Aufgaben als CSV-Datei für Excel.",
+    "settings.data": "Daten", "settings.export": "Aufgaben exportieren", "settings.exportNote": "Alle Aufgaben als CSV-Datei für Excel oder als JSON für andere Programme.", "settings.exportJson": "JSON herunterladen",
     "settings.exportBtn": "CSV herunterladen", "settings.reset": "Demo zurücksetzen", "settings.resetNote": "Löscht deine Eingaben und lädt die Beispieldaten neu.",
     "help.crumb": "Support", "help.title": "Hilfe-Center", "help.soon": "Video folgt", "help.min": "Kurzvideo",
     "onb.step": "Schritt {x} von 3", "onb.h1": "Willkommen bei Workpine", "onb.p1": "In drei kurzen Schritten ist dein Board bereit.", "onb.name": "Wie heißt du?",
@@ -430,7 +430,7 @@ const TEXTE = {
     "prio.hoch": "Hoch", "prio.mittel": "Mittel", "prio.niedrig": "Niedrig",
     "project.h": "Neues Projekt", "project.lead": "Jedes Projekt hat sein eigenes Board.", "project.name": "Projektname", "project.create": "Projekt anlegen",
     "toast.task": "Aufgabe angelegt", "toast.invite": "Einladung an {x} gesendet", "toast.copied": "Link kopiert", "toast.project": "Projekt angelegt",
-    "toast.export": "CSV heruntergeladen", "toast.reset": "Demo zurückgesetzt", "toast.required": "Bitte gib einen Titel ein", "toast.email": "Bitte gib eine gültige E-Mail-Adresse ein",
+    "toast.export": "CSV heruntergeladen", "toast.exportJson": "JSON heruntergeladen", "toast.reset": "Demo zurückgesetzt", "toast.required": "Bitte gib einen Titel ein", "toast.email": "Bitte gib eine gültige E-Mail-Adresse ein",
     "toast.done": "Aufgabe erledigt", "toast.saved": "Einstellung gespeichert",
     "help.v1": "Registrieren und loslegen", "help.v2": "Aufgaben anlegen und verschieben", "help.v3": "Team einladen", "help.v4": "Projekte verwalten", "help.v5": "Daten exportieren", "help.v6": "Sprache und Design ändern",
     csv: ["Titel", "Status", "Zuständig", "Priorität", "Fällig"]
@@ -451,7 +451,7 @@ const TEXTE = {
     "settings.dark": "Dark theme", "settings.darkNote": "Easier on the eyes at night.",
     "settings.notify": "Notifications", "settings.notifyTitle": "Emails from Workpine", "settings.notifyNote": "Choose what we tell you about.",
     "settings.prefMail": "When someone assigns a task to me", "settings.prefDue": "One day before a task is due", "settings.prefWeekly": "Weekly summary on Monday",
-    "settings.data": "Data", "settings.export": "Export tasks", "settings.exportNote": "All tasks as a CSV file for Excel.",
+    "settings.data": "Data", "settings.export": "Export tasks", "settings.exportNote": "All tasks as a CSV file for Excel or as JSON for other tools.", "settings.exportJson": "Download JSON",
     "settings.exportBtn": "Download CSV", "settings.reset": "Reset demo", "settings.resetNote": "Deletes your changes and reloads the sample data.",
     "help.crumb": "Support", "help.title": "Help center", "help.soon": "Video coming soon", "help.min": "Short video",
     "onb.step": "Step {x} of 3", "onb.h1": "Welcome to Workpine", "onb.p1": "Your board is ready in three quick steps.", "onb.name": "What's your name?",
@@ -463,7 +463,7 @@ const TEXTE = {
     "prio.hoch": "High", "prio.mittel": "Medium", "prio.niedrig": "Low",
     "project.h": "New project", "project.lead": "Every project gets its own board.", "project.name": "Project name", "project.create": "Create project",
     "toast.task": "Task created", "toast.invite": "Invite sent to {x}", "toast.copied": "Link copied", "toast.project": "Project created",
-    "toast.export": "CSV downloaded", "toast.reset": "Demo reset", "toast.required": "Please enter a title", "toast.email": "Please enter a valid email address",
+    "toast.export": "CSV downloaded", "toast.exportJson": "JSON downloaded", "toast.reset": "Demo reset", "toast.required": "Please enter a title", "toast.email": "Please enter a valid email address",
     "toast.done": "Task completed", "toast.saved": "Setting saved",
     "help.v1": "Sign up and get started", "help.v2": "Create and move tasks", "help.v3": "Invite your team", "help.v4": "Manage projects", "help.v5": "Export your data", "help.v6": "Change language and theme",
     csv: ["Title", "Status", "Assignee", "Priority", "Due"]
@@ -754,6 +754,11 @@ document.addEventListener("click", async (e) => {
       const csv = zeilen.map((z) => z.map((v) => `"${String(v ?? "").replace(/"/g, '""')}"`).join(";")).join("\n");
       const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv" })); a.download = "workpine-aufgaben.csv"; a.click();
       hinweis(t("toast.export")); break;
+    }
+    case "export-json": {
+      const daten = JSON.stringify({ team: s.team, projekte: s.projects, aufgaben: s.tasks }, null, 2);
+      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([daten], { type: "application/json" })); a.download = "workpine-aufgaben.json"; a.click();
+      hinweis(t("toast.exportJson")); break;
     }
   }
 });
