@@ -23,6 +23,8 @@ export function buildVideo(video, lang, { from = "voice", url, output } = {}) {
   const run = (cmd, a) => execFileSync(cmd, a, { stdio: "inherit", cwd: HERE });
   const start = STEPS.indexOf(from);
   const t0 = Date.now();
+  let tStep = Date.now();
+  const lap = (name) => { console.log(`\n⏱ ${name}: ${Math.round((Date.now() - tStep) / 1000)} s`); tStep = Date.now(); };
 
   // 1. Voice: paragraph by paragraph, only changed paragraphs cost money
   if (start <= 0) {
@@ -30,9 +32,11 @@ export function buildVideo(video, lang, { from = "voice", url, output } = {}) {
     fs.writeFileSync(md, video.script[lang].join("\n\n") + "\n");
     run(PY, ["voiceover.py", md, folder, "--lang", lang]);
   }
+  if (tStep) lap("Voice");
   // 2. Word timings with Whisper
   if (start <= 1) run(PY, ["word_timings.py", folder, "--lang", lang]);
 
+  if (tStep) lap("Word timings");
   // 3. Check keywords and record
   const shotList = path.join(folder, "shotlist.json");
   fs.writeFileSync(shotList, JSON.stringify(video.shotList, null, 1));
@@ -41,6 +45,7 @@ export function buildVideo(video, lang, { from = "voice", url, output } = {}) {
     run("node", ["record.mjs", shotList, folder, "--lang", lang, ...(url ? ["--url", url] : [])]);
   }
 
+  if (tStep) lap("Recording");
   // 4. Assemble the data for Remotion
   // Captions: original text with Whisper timings (transcript.json), otherwise what was heard
   const transcriptFile = fs.existsSync(path.join(folder, "transcript.json")) ? "transcript.json" : "words.json";
@@ -71,6 +76,7 @@ export function buildVideo(video, lang, { from = "voice", url, output } = {}) {
     shell: process.platform === "win32",
   });
 
+  if (tStep) lap("Rendering");
   // 6. Captions: SRT for YouTube, VTT for Udemy (Udemy only accepts .vtt) – lesson 6.5
   fs.writeFileSync(target.replace(/\.mp4$/, ".srt"), srt(words, 2.5));
   fs.writeFileSync(target.replace(/\.mp4$/, ".vtt"), vtt(words, 2.5));

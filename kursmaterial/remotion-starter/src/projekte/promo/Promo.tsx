@@ -43,7 +43,7 @@ const Hook: React.FC<{ text: string }> = ({ text }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const hoch = height > width;
-  const p = spring({ frame, fps, config: { damping: 14, stiffness: 180 } });
+  const p = spring({ frame, fps, config: bewegung.feder });
   return (
     <AbsoluteFill style={{ backgroundColor: farben.tinte, justifyContent: "center", alignItems: "center", padding: 80 }}>
       <div

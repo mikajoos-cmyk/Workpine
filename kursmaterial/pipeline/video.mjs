@@ -23,6 +23,8 @@ export function baueVideo(video, lang, { ab = "stimme", url, ausgabe } = {}) {
   const lauf = (cmd, a) => execFileSync(cmd, a, { stdio: "inherit", cwd: HIER });
   const start = SCHRITTE.indexOf(ab);
   const t0 = Date.now();
+  let tSchritt = Date.now();
+  const zeit = (name) => { console.log(`\n⏱ ${name}: ${Math.round((Date.now() - tSchritt) / 1000)} s`); tSchritt = Date.now(); };
 
   // 1. Stimme: Absatz für Absatz, nur Geändertes kostet
   if (start <= 0) {
@@ -30,9 +32,11 @@ export function baueVideo(video, lang, { ab = "stimme", url, ausgabe } = {}) {
     fs.writeFileSync(md, video.sprechtext[lang].join("\n\n") + "\n");
     lauf(PY, ["vertonen.py", md, ordner, "--lang", lang]);
   }
+  if (tSchritt) zeit("Stimme");
   // 2. Wortzeiten mit Whisper
   if (start <= 1) lauf(PY, ["wortzeiten.py", ordner, "--lang", lang]);
 
+  if (tSchritt) zeit("Wortzeiten");
   // 3. Stichwörter prüfen und aufnehmen
   const drehbuch = path.join(ordner, "drehbuch.json");
   fs.writeFileSync(drehbuch, JSON.stringify(video.drehbuch, null, 1));
@@ -41,6 +45,7 @@ export function baueVideo(video, lang, { ab = "stimme", url, ausgabe } = {}) {
     lauf("node", ["aufnehmen.mjs", drehbuch, ordner, "--lang", lang, ...(url ? ["--url", url] : [])]);
   }
 
+  if (tSchritt) zeit("Aufnahme");
   // 4. Daten für Remotion zusammenstellen
   // Untertitel: Originaltext mit Whisper-Zeiten (untertitel.json), sonst das Gehörte
   const utDatei = fs.existsSync(path.join(ordner, "untertitel.json")) ? "untertitel.json" : "wortzeiten.json";
@@ -71,6 +76,7 @@ export function baueVideo(video, lang, { ab = "stimme", url, ausgabe } = {}) {
     shell: process.platform === "win32",
   });
 
+  if (tSchritt) zeit("Rendern");
   // 6. Untertitel: SRT für YouTube, VTT für Udemy (Udemy nimmt nur .vtt) – Lektion 6.5
   fs.writeFileSync(ziel.replace(/\.mp4$/, ".srt"), srt(woerter, 2.5));
   fs.writeFileSync(ziel.replace(/\.mp4$/, ".vtt"), vtt(woerter, 2.5));
