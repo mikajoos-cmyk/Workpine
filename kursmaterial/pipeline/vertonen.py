@@ -124,9 +124,10 @@ def fish_tts(text: str, stimme: str, modell: str, ziel: Path) -> None:
 
 
 def google_tts(text: str, stimme: str, ziel: Path) -> None:
-    schluessel = os.environ.get("GOOGLE_TTS_API_KEY")
+    # Eigener TTS-Schlüssel oder ein allgemeiner Google-Schlüssel, bei dem die Text-to-Speech-API freigegeben ist
+    schluessel = os.environ.get("GOOGLE_TTS_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if not schluessel:
-        sys.exit("GOOGLE_TTS_API_KEY fehlt.")
+        sys.exit("GOOGLE_TTS_API_KEY fehlt (oder GOOGLE_API_KEY mit freigegebener Text-to-Speech-API).")
     sprache = "-".join(stimme.split("-")[:2])
     # Chirp 3 HD kennt keine Pausen-Tags: [break] wird zu einer Satzpause
     text = text.replace("[long-break]", "…").replace("[break]", ",")
