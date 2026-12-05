@@ -94,7 +94,7 @@ const LogoSzene: React.FC<{ text: string }> = ({ text }) => {
   );
 };
 
-// Quer: das ganze Fenster mit leichter Kamerafahrt zum Fokus. Hoch: nur der Bereich fokusHoch (Seitenverhältnis wie der Ausschnitt)
+// Quer: das ganze Fenster mit leichter Kamerafahrt zum Fokus. Hoch: nur der Bereich fokusHoch, der Rahmen übernimmt dessen Seitenverhältnis
 const Bildschirm: React.FC<{ text: string; bild: string; fokus: Fokus; fokusHoch?: Fokus; dauer: number }> = ({ text, bild, fokus: fokusQuer, fokusHoch, dauer }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
@@ -105,8 +105,10 @@ const Bildschirm: React.FC<{ text: string; bild: string; fokus: Fokus; fokusHoch
   const k = interpolate(frame, [0, dauer], [0, 1], { easing: bewegung.rein, extrapolateRight: "clamp" });
 
   // Bildausschnitt: quer das ganze Fenster, hoch nur der Fokus
-  const ausschnittB = hoch ? 960 : 1500;
-  const ausschnittH = hoch ? 1150 : 844;
+  // Hoch: Der Rahmen übernimmt das Seitenverhältnis von fokusHoch (höchstens 960 × 1150), damit unter flachen Inhalten kein Leerraum bleibt
+  const hochB = Math.min(960, (1150 * fokus.w) / fokus.h);
+  const ausschnittB = hoch ? hochB : 1500;
+  const ausschnittH = hoch ? (hochB * fokus.h) / fokus.w : 844;
   const quelleB = hoch ? fokus.w : 1920;
   const s0 = ausschnittB / quelleB;
   const s = s0 * (1 + 0.04 * k);

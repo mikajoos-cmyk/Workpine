@@ -94,7 +94,7 @@ const LogoScene: React.FC<{ text: string }> = ({ text }) => {
   );
 };
 
-// Landscape: the whole window with a gentle camera move toward the focus. Portrait: only the focusPortrait region (same aspect ratio as the crop)
+// Landscape: the whole window with a gentle camera move toward the focus. Portrait: only the focusPortrait region, frame follows its aspect ratio
 const ScreenScene: React.FC<{ text: string; image: string; focus: Focus; focusPortrait?: Focus; duration: number }> = ({ text, image, focus: focusLandscape, focusPortrait, duration }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
@@ -104,9 +104,11 @@ const ScreenScene: React.FC<{ text: string; image: string; focus: Focus; focusPo
   // slow camera-move zoom onto the focus region
   const k = interpolate(frame, [0, duration], [0, 1], { easing: motion.enter, extrapolateRight: "clamp" });
 
-  // Crop: landscape the whole window, portrait only the focus
-  const cropW = portrait ? 960 : 1500;
-  const cropH = portrait ? 1150 : 844;
+  // Crop: landscape the whole window. Portrait only the focus, and the frame takes the focus aspect ratio
+  // (fitted into at most 960 x 1150), so no empty screenshot area is shown below short content
+  const portraitW = Math.min(960, (1150 * focus.w) / focus.h);
+  const cropW = portrait ? portraitW : 1500;
+  const cropH = portrait ? (portraitW * focus.h) / focus.w : 844;
   const sourceW = portrait ? focus.w : 1920;
   const s0 = cropW / sourceW;
   const s = s0 * (1 + 0.04 * k);
