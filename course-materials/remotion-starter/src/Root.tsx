@@ -17,7 +17,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1920}
           height={1080}
-          defaultProps={{ title: "Team einladen", subtitle: "So holst du Kolleginnen und Kollegen in Workpine", chapter: "Hilfe · Workpine" }}
+          defaultProps={{ title: "Invite your team", subtitle: "How to bring your colleagues into Workpine", chapter: "Help · Workpine" }}
         />
         <Composition
           id="EndCard"
@@ -26,7 +26,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1920}
           height={1080}
-          defaultProps={{ line: "Fertig! Dein Team ist an Bord.", link: "workpine.joos-soft-solutions.de" }}
+          defaultProps={{ line: "Done! Your team is on board.", link: "workpine.joos-soft-solutions.de" }}
         />
       </Folder>
 
