@@ -1,10 +1,10 @@
 import React from "react";
 import { Composition, Folder } from "remotion";
 import { Bewegung } from "./grundlagen/Bewegung";
-import { Hilfevideo, hilfevideoMetadaten, type HilfevideoProps } from "./projekte/hilfevideo/Hilfevideo";
-import { Promo, promoMetadaten, type PromoProps } from "./projekte/promo/Promo";
-import { Abspann, type AbspannProps } from "./szenen/Abspann";
-import { Titel, type TitelProps } from "./szenen/Titel";
+import { Hilfevideo, hilfevideoMetadaten } from "./projekte/hilfevideo/Hilfevideo";
+import { Promo, promoMetadaten } from "./projekte/promo/Promo";
+import { Abspann } from "./szenen/Abspann";
+import { Titel } from "./szenen/Titel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -17,7 +17,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1920}
           height={1080}
-          defaultProps={{ titel: "Team einladen", untertitel: "So holst du Kolleginnen und Kollegen in Workpine", kapitel: "Hilfe · Workpine" } satisfies TitelProps}
+          defaultProps={{ titel: "Team einladen", untertitel: "So holst du Kolleginnen und Kollegen in Workpine", kapitel: "Hilfe · Workpine" }}
         />
         <Composition
           id="Abspann"
@@ -26,7 +26,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1920}
           height={1080}
-          defaultProps={{ zeile: "Fertig! Dein Team ist an Bord.", link: "workpine.joos-soft-solutions.de" } satisfies AbspannProps}
+          defaultProps={{ zeile: "Fertig! Dein Team ist an Bord.", link: "workpine.joos-soft-solutions.de" }}
         />
       </Folder>
 
@@ -42,7 +42,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1920}
           height={1080}
-          defaultProps={{ lang: "de" } satisfies PromoProps}
+          defaultProps={{ lang: "de" }}
           calculateMetadata={promoMetadaten}
         />
         <Composition
@@ -52,7 +52,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1080}
           height={1920}
-          defaultProps={{ lang: "de" } satisfies PromoProps}
+          defaultProps={{ lang: "de" }}
           calculateMetadata={promoMetadaten}
         />
       </Folder>
@@ -65,7 +65,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1920}
           height={1080}
-          defaultProps={{ id: "team-einladen", lang: "de", untertitelAn: true } satisfies HilfevideoProps}
+          defaultProps={{ id: "team-einladen", lang: "en", untertitelAn: true }}
           calculateMetadata={hilfevideoMetadaten}
         />
       </Folder>
