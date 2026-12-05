@@ -1,0 +1,5 @@
+{
+  "budget_usd": 5.0,
+  "baseline_spent_usd": null,
+  "note": "Usage = Fish usage so far minus baseline. The baseline is set automatically on the first run."
+}

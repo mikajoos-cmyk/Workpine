@@ -1,0 +1,12 @@
+{
+  "bpm": 120,
+  "beatsPerBar": 4,
+  "music": "promo/music.wav",
+  "link": "your-site.com",
+  "scenes": [
+    { "type": "hook", "bars": 1, "text": { "de": "Frage, die weh tut?", "en": "A question that hurts?" } },
+    { "type": "logo", "bars": 2, "text": { "de": "Dein Produkt in einem Satz.", "en": "Your product in one sentence." } },
+    { "type": "screen", "bars": 3, "image": "promo/screen-{lang}.png", "text": { "de": "Vorteil eins", "en": "Benefit one" }, "focus": { "x": 300, "y": 150, "w": 1300, "h": 760 } },
+    { "type": "cta", "bars": 2, "text": { "de": "Jetzt ausprobieren", "en": "Try it now" } }
+  ]
+}

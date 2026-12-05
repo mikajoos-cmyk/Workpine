@@ -1,0 +1,16 @@
+{
+  "provider": "fish",
+  "fish": {
+    "model": "drama-3",
+    "voices": {
+      "de": "YOUR-FISH-VOICE-ID",
+      "en": "YOUR-FISH-VOICE-ID"
+    }
+  },
+  "google": {
+    "voices": {
+      "de": "de-DE-Chirp3-HD-Charon",
+      "en": "en-US-Chirp3-HD-Charon"
+    }
+  }
+}

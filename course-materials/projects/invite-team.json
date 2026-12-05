@@ -1,0 +1,55 @@
+{
+  "id": "invite-team",
+  "title": { "de": "Team einladen", "en": "Invite your team" },
+  "subtitle": { "de": "So holst du Kolleginnen und Kollegen in Workpine", "en": "How to bring your colleagues into Workpine" },
+  "chapter": { "de": "Hilfe · Workpine", "en": "Help · Workpine" },
+  "endCard": { "de": "Fertig! Dein Team ist an Bord.", "en": "Done! Your team is on board." },
+  "link": "workpine.joos-soft-solutions.de",
+  "burnInCaptions": true,
+  "script": {
+    "de": [
+      "Du willst nicht allein im Board arbeiten? Dann hol dir dein Team dazu. In diesem kurzen Video zeige ich dir, wie du in Workpine jemanden einlädst, welche Rolle du dabei vergibst und wie du alternativ einfach einen Link teilst.",
+      "Wir starten auf dem Board. Links in der Seitenleiste findest du den Punkt Team. Ein Klick darauf, und du siehst zwei Bereiche.",
+      "Links stehen alle Mitglieder, die schon dabei sind. Bei uns sind das Alex, Sam und Jo. Rechts daneben kannst du neue Leute einladen.",
+      "Trag zuerst die E-Mail-Adresse ein. Ich nehme mal Lena, also {lena at beispiel punkt de|lena@beispiel.de}.",
+      "Darunter wählst du die Rolle. Guck mal, es gibt drei. Ein Mitglied darf Aufgaben anlegen und bearbeiten. Ein Admin darf alles, auch andere Mitglieder verwalten. Und ein Gast darf nur lesen und kommentieren. Das ist übrigens praktisch für Kunden.",
+      "Für Lena reicht Mitglied völlig. Also klicke ich auf Mitglied und dann auf Einladung senden.",
+      "Zack, unten kommt eine kurze Bestätigung. Und in der Liste steht ihre Adresse jetzt mit dem Hinweis Eingeladen. Sobald Lena die E-Mail öffnet und auf den Link klickt, ist sie mit im Board.",
+      "Du kannst übrigens auch ganz ohne E-Mail einladen. Darunter steht ein Einladungslink. Klick auf Kopieren und schick den Link einfach im Chat an dein Team.",
+      "Das war's schon. [break] Kurz zusammengefasst: Team öffnen, Adresse eintragen, Rolle wählen, senden. Oder einfach den Link teilen. Viel Spaß beim gemeinsamen Arbeiten!"
+    ],
+    "en": [
+      "Don't want to work on your board alone? Then bring your team in. In this short video, I'll show you how to invite someone to Workpine, which role to give them, and how you can simply share a link instead.",
+      "We start on the board. On the left, in the sidebar, you'll find Team. One click on it, and you see two areas.",
+      "On the left are all the members who are already here. In our case that's Alex, Sam and Jo. Right next to it, you can invite new people.",
+      "First, type in the email address. Let's take Lena, so {lena at example dot com|lena@example.com}.",
+      "Below that, you pick the role. Look, there are three. A member can create and edit tasks. An admin can do everything, including managing other members. And a guest can only read and comment. That's actually handy for clients.",
+      "For Lena, member is totally fine. So I click on member and then on send invite.",
+      "There we go, a short confirmation pops up at the bottom. And in the list, her address now shows up with the label invited. As soon as Lena opens the email and clicks the link, she's on the board.",
+      "By the way, you can also invite people without any email. Below, there's an invite link. Click copy and just send the link to your team in your chat.",
+      "And that's it. [break] Quick recap: open Team, enter the address, pick a role, send. Or just share the link. Have fun working together!"
+    ]
+  },
+  "shotList": {
+    "start": "demo",
+    "steps": [
+      { "at": { "de": "@Seitenleiste", "en": "@sidebar" }, "point": "nav-team" },
+      { "at": { "de": "@Klick", "en": "@click" }, "click": "nav-team" },
+      { "at": { "de": "@Mitglieder", "en": "@members" }, "highlight": "member-list", "duration": 3.2 },
+      { "at": { "de": "@einladen", "en": "@invite#2" }, "point": "invite-email" },
+      { "at": { "de": "@E-Mail-Adresse", "en": "@email" }, "click": "invite-email" },
+      { "at": { "de": "@Lena", "en": "@Lena" }, "into": "invite-email", "type": { "de": "lena@beispiel.de", "en": "lena@example.com" }, "zoom": "invite-email", "zoomDuration": 3 },
+      { "at": { "de": "@Rolle#2", "en": "@role#2" }, "click": "invite-role", "zoom": { "x": 1160, "y": 270, "w": 730, "h": 270 }, "zoomDuration": 14.5 },
+      { "at": { "de": "@Mitglied#2", "en": "@member#2" }, "point": "invite-role-opt-0" },
+      { "at": { "de": "@Admin", "en": "@admin" }, "point": "invite-role-opt-1" },
+      { "at": { "de": "@Gast", "en": "@guest" }, "point": "invite-role-opt-2" },
+      { "at": { "de": "@klicke", "en": "@click#2" }, "click": "invite-role-opt-0" },
+      { "at": { "de": "@Zack-0.5", "en": "@There we go-0.5" }, "click": "send-invite" },
+      { "at": { "de": "@Bestätigung", "en": "@confirmation" }, "highlight": "toast", "duration": 1.2 },
+      { "at": { "de": "@Liste", "en": "@list" }, "zoom": "member-list", "zoomDuration": 4, "highlight": "member-list", "duration": 4 },
+      { "at": { "de": "@Einladungslink", "en": "@invite link" }, "highlight": "invite-link", "duration": 2.5 },
+      { "at": { "de": "@Kopieren", "en": "@copy" }, "click": "copy-link" },
+      { "at": { "de": "@Team öffnen", "en": "@open Team" }, "click": "nav-board" }
+    ]
+  }
+}

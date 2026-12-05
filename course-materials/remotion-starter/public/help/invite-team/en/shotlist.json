@@ -1,0 +1,143 @@
+{
+ "start": "demo",
+ "steps": [
+  {
+   "at": {
+    "de": "@Seitenleiste",
+    "en": "@sidebar"
+   },
+   "point": "nav-team"
+  },
+  {
+   "at": {
+    "de": "@Klick",
+    "en": "@click"
+   },
+   "click": "nav-team"
+  },
+  {
+   "at": {
+    "de": "@Mitglieder",
+    "en": "@members"
+   },
+   "highlight": "member-list",
+   "duration": 3.2
+  },
+  {
+   "at": {
+    "de": "@einladen",
+    "en": "@invite#2"
+   },
+   "point": "invite-email"
+  },
+  {
+   "at": {
+    "de": "@E-Mail-Adresse",
+    "en": "@email"
+   },
+   "click": "invite-email"
+  },
+  {
+   "at": {
+    "de": "@Lena",
+    "en": "@Lena"
+   },
+   "into": "invite-email",
+   "type": {
+    "de": "lena@beispiel.de",
+    "en": "lena@example.com"
+   },
+   "zoom": "invite-email",
+   "zoomDuration": 3
+  },
+  {
+   "at": {
+    "de": "@Rolle#2",
+    "en": "@role#2"
+   },
+   "click": "invite-role",
+   "zoom": {
+    "x": 1160,
+    "y": 270,
+    "w": 730,
+    "h": 270
+   },
+   "zoomDuration": 14.5
+  },
+  {
+   "at": {
+    "de": "@Mitglied#2",
+    "en": "@member#2"
+   },
+   "point": "invite-role-opt-0"
+  },
+  {
+   "at": {
+    "de": "@Admin",
+    "en": "@admin"
+   },
+   "point": "invite-role-opt-1"
+  },
+  {
+   "at": {
+    "de": "@Gast",
+    "en": "@guest"
+   },
+   "point": "invite-role-opt-2"
+  },
+  {
+   "at": {
+    "de": "@klicke",
+    "en": "@click#2"
+   },
+   "click": "invite-role-opt-0"
+  },
+  {
+   "at": {
+    "de": "@Zack-0.5",
+    "en": "@There we go-0.5"
+   },
+   "click": "send-invite"
+  },
+  {
+   "at": {
+    "de": "@Bestätigung",
+    "en": "@confirmation"
+   },
+   "highlight": "toast",
+   "duration": 1.2
+  },
+  {
+   "at": {
+    "de": "@Liste",
+    "en": "@list"
+   },
+   "zoom": "member-list",
+   "zoomDuration": 4,
+   "highlight": "member-list",
+   "duration": 4
+  },
+  {
+   "at": {
+    "de": "@Einladungslink",
+    "en": "@invite link"
+   },
+   "highlight": "invite-link",
+   "duration": 2.5
+  },
+  {
+   "at": {
+    "de": "@Kopieren",
+    "en": "@copy"
+   },
+   "click": "copy-link"
+  },
+  {
+   "at": {
+    "de": "@Team öffnen",
+    "en": "@open Team"
+   },
+   "click": "nav-board"
+  }
+ ]
+}

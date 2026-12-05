@@ -177,6 +177,8 @@ def main() -> None:
         stimme = cfg["google"]["stimmen"][a.lang]
 
     absaetze = absaetze_lesen(a.sprechtext)
+    if not absaetze:
+        sys.exit(f"{a.sprechtext} enthält keinen Text zum Vertonen.")
     a.ausgabe.mkdir(parents=True, exist_ok=True)
     meta_datei = a.ausgabe / "absaetze.json"
     alt = {x["hash"]: x for x in json.loads(meta_datei.read_text(encoding="utf-8"))} if meta_datei.exists() else {}

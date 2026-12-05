@@ -1,0 +1,12 @@
+{
+  "name": "workpine-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Pipeline scripts: voiceover, word timings, recording, render batch",
+  "dependencies": {
+    "playwright": "1.63.0"
+  },
+  "scripts": {
+    "browser": "playwright install chromium"
+  }
+}
